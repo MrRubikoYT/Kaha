@@ -1,0 +1,10 @@
+C:\Users\Kondr\source\repos\Kaha\Kaha\obj\Debug\Kaha.csproj.AssemblyReference.cache
+C:\Users\Kondr\source\repos\Kaha\Kaha\obj\Debug\Kaha.Form1.resources
+C:\Users\Kondr\source\repos\Kaha\Kaha\obj\Debug\Kaha.Properties.Resources.resources
+C:\Users\Kondr\source\repos\Kaha\Kaha\obj\Debug\Kaha.csproj.GenerateResource.cache
+C:\Users\Kondr\source\repos\Kaha\Kaha\obj\Debug\Kaha.csproj.CoreCompileInputs.cache
+C:\Users\Kondr\source\repos\Kaha\Kaha\bin\Debug\Kaha.exe.config
+C:\Users\Kondr\source\repos\Kaha\Kaha\bin\Debug\Kaha.exe
+C:\Users\Kondr\source\repos\Kaha\Kaha\bin\Debug\Kaha.pdb
+C:\Users\Kondr\source\repos\Kaha\Kaha\obj\Debug\Kaha.exe
+C:\Users\Kondr\source\repos\Kaha\Kaha\obj\Debug\Kaha.pdb
